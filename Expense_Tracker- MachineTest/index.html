@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="Container">
+
+    <h2 align="center" style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">Expense Tracker</h2>
+
+    <input type="number" id="income" placeholder="Income">
+    <br>
+    <br>
+    <input type="number" id="amount" placeholder="Expence">
+    <input type="text" id="item" placeholder="For What">
+
+    <button type="submit" id="submit"> Add Expense</button>
+
+    <ul id="list"></ul>
+    
+
+    <h3 style="color: rgb(12, 147, 0); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Total Income: ₹ <span id="totalIncome">0</span></h3>
+    <h3 style="color: rgb(196, 34, 34);  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Total Expense: ₹ <span id="totalExpense">0</span></h3>
+    <h3 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Balance: ₹ <span id="balance">0</span></h3>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

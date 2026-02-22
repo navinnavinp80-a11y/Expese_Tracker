@@ -1,0 +1,47 @@
+body{
+    background-image: linear-gradient(to right, #3C71C7, #53EDC1);
+}
+
+.Container{
+    margin-left: 550px;
+    background-color: white;
+    border-radius: 10px;
+    width: 530px;
+    height: 400px;
+    padding-left: 30px;
+    padding-top: 30px;
+}
+
+input{
+    height: 40px;
+    border-radius: 15px;
+    font-size: 15px;
+    padding-left: 20px;
+}
+
+#submit{
+    height: 40px;
+    border-radius: 10px;
+    background-color: #146eff;
+    color: white;
+    border: none;
+
+}
+
+#submit:hover{
+    background-color: #0846a9;
+}
+
+.delete-btn{
+    margin-left: 10px;
+    background-color: #146eff;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    height: 20px;
+}
+
+.Expense_list{
+    font-weight: bold;
+    font-size: 17px;
+}
